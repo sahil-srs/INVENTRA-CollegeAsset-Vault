@@ -1,0 +1,13 @@
+# pcNumber,statusCode(0=Working 1=Faulty 2=Inspection),assetId
+1,0,PC-01
+2,0,PC-02
+3,1,PC-03
+4,0,PC-04
+5,0,PC-05
+6,0,PC-06
+7,0,PC-07
+8,2,PC-08
+9,1,PC-09
+10,0,PC-10
+11,0,PC-11
+12,0,PC-12
